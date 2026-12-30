@@ -1,4 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "enabled": false
+  "description": "Renovate looks for a dev branch unless a repository names another one, and this repository has only main.",
+  "extends": [
+    "github>nics-dp/meta:renovate-preset"
+  ],
+  "baseBranchPatterns": [
+    "main"
+  ]
 }
